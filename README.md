@@ -1,5 +1,5 @@
-# 2025-lets-talk-digital-clinical-safety
+# Making clinical safety better
 
-Presentation for Let's Talk Digital 2025
+The deck has moved to [slides.marcusbaw.com](https://slides.marcusbaw.com/2025-lets-talk-digital-clinical-safety/). See its [talk page](https://marcusbaw.com/presentations/2025/lets-talk-digital-clinical-safety/).
 
-Describes the awful process of 'traditional' clinical safety practice, and showcases some work being done to modernise Clinical Safety
+[Current source](https://github.com/pacharanero/presentations/tree/live/2025-lets-talk-digital-clinical-safety).
